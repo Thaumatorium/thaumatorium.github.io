@@ -70,7 +70,7 @@ var E = t(u(), 1),
 	S = (I, G, l) => (D(I, typeof G != "symbol" ? G + "" : G, l), l);
 function T(I, G) {
 	let l = Array.from({ length: I.length }, (b, Z) => ({ start: Z, end: Z + 1 }));
-	for (; l.length > 1; ) {
+	for (; l.length > 1;) {
 		let b = null;
 		for (let Z = 0; Z < l.length - 1; Z++) {
 			let W = I.slice(l[Z].start, l[Z + 1].end),
@@ -134,7 +134,7 @@ var H = class {
 			for (;;) {
 				let d = null,
 					R = N;
-				for (; (Z.lastIndex = R), (d = Z.exec(I)), !(d == null || c.has(d[0])); ) R = d.index + 1;
+				for (; (Z.lastIndex = R), (d = Z.exec(I)), !(d == null || c.has(d[0]));) R = d.index + 1;
 				let C = d?.index ?? I.length;
 				for (let A of I.substring(N, C).matchAll(b)) {
 					let p = this.textEncoder.encode(A[0]),

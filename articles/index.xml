@@ -2,17 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>NostraDavid's Articles on Thaumatorium</title>
-    <link>http://thaumatorium.com/articles/</link>
+    <link>https://thaumatorium.com/articles/</link>
     <description>Recent content in NostraDavid's Articles on Thaumatorium</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 16 Apr 2026 20:54:39 +0200</lastBuildDate>
-    <atom:link href="http://thaumatorium.com/articles/index.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://thaumatorium.com/articles/index.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Will the Real Ascii Table please stand up?</title>
-      <link>http://thaumatorium.com/articles/real-ascii-table/</link>
+      <link>https://thaumatorium.com/articles/real-ascii-table/</link>
       <pubDate>Sun, 08 Mar 2026 14:54:40 +0100</pubDate>
-      <guid>http://thaumatorium.com/articles/real-ascii-table/</guid>
+      <guid>https://thaumatorium.com/articles/real-ascii-table/</guid>
       <description>&lt;p&gt;Most ASCII tables are formatted in a way that hides the interesting part: ASCII is a 7-bit layout with structure, not
 just a list of characters.&lt;/p&gt;
 &lt;p&gt;If you split the table by the top 2 bits, and use the lower 5 bits as the row index, the design suddenly becomes
@@ -27,9 +27,9 @@ obvious:&lt;/p&gt;
     </item>
     <item>
       <title>Programming Logic Is Quaternary Not Binary (Tony Hoare did nothing wrong)</title>
-      <link>http://thaumatorium.com/articles/programming-logic-is-quaternary-not-binary/</link>
+      <link>https://thaumatorium.com/articles/programming-logic-is-quaternary-not-binary/</link>
       <pubDate>Sat, 23 Aug 2025 14:31:07 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/programming-logic-is-quaternary-not-binary/</guid>
+      <guid>https://thaumatorium.com/articles/programming-logic-is-quaternary-not-binary/</guid>
       <description>&lt;p&gt;Alternative titles:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&amp;ldquo;Tony Hoare did nothing wrong - in fact, he didn&amp;rsquo;t go far enough&amp;rdquo;&lt;/li&gt;
@@ -47,9 +47,9 @@ and last but not least Lua.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Dutch murders between 2017-2021</title>
-      <link>http://thaumatorium.com/articles/dutch-murder-2017-2021/</link>
+      <link>https://thaumatorium.com/articles/dutch-murder-2017-2021/</link>
       <pubDate>Thu, 21 Aug 2025 23:28:52 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/dutch-murder-2017-2021/</guid>
+      <guid>https://thaumatorium.com/articles/dutch-murder-2017-2021/</guid>
       <description>&lt;p&gt;The Dutch government (OCW - Onderwijs, Cultuur en Wetenschap) has been making &lt;a href="https://www.ocwincijfers.nl/sectoren/emancipatie/sociale-veiligheid/sociale-veiligheid"&gt;this one chart&lt;/a&gt; available, which bothers me.&lt;/p&gt;
 &lt;p&gt;Here is my version (using the same data) - the self-documented code can be found &lt;a href="./relative_code.py"&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img src="./relatie-dader-slachtoffer-stacked-percent-2017-2021.svg" alt="SVG chart"&gt;&lt;/p&gt;
@@ -57,9 +57,9 @@ and last but not least Lua.&lt;/p&gt;</description>
     </item>
     <item>
       <title>How I fixed Reddit</title>
-      <link>http://thaumatorium.com/articles/how-i-fixed-reddit/</link>
+      <link>https://thaumatorium.com/articles/how-i-fixed-reddit/</link>
       <pubDate>Fri, 17 Jul 2020 00:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/articles/how-i-fixed-reddit/</guid>
+      <guid>https://thaumatorium.com/articles/how-i-fixed-reddit/</guid>
       <description>&lt;p&gt;2024: Just use Lemmy, lmao - &lt;a href="https://programming.dev/"&gt;programming.dev&lt;/a&gt;&lt;/p&gt;
 &lt;del&gt;
 ## For context
@@ -74,9 +74,9 @@ and last but not least Lua.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Optimizing your site by splitting JS/CSS into layers</title>
-      <link>http://thaumatorium.com/articles/splitting-js-css-into-2-or-3-files/</link>
+      <link>https://thaumatorium.com/articles/splitting-js-css-into-2-or-3-files/</link>
       <pubDate>Fri, 29 Nov 2019 00:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/splitting-js-css-into-2-or-3-files/</guid>
+      <guid>https://thaumatorium.com/articles/splitting-js-css-into-2-or-3-files/</guid>
       <description>&lt;p&gt;My idea is to split CSS into 3 parts (layers), where each outer part effectively builds on top of the inner part. The same applies to JS. This idea came from analyzing coverage using &lt;a href="https://developers.google.com/web/tools/chrome-devtools/coverage"&gt;Chrome DevTools&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id="steps-to-optimize"&gt;
 	&lt;a class="self-link" href="#steps-to-optimize"&gt;
@@ -94,9 +94,9 @@ After analyzing coverage, split the JS/CSS files into three categories:&lt;/p&gt
     </item>
     <item>
       <title>Spark Files: Keeping Track of Your Ideas, Concepts &amp; Thoughts</title>
-      <link>http://thaumatorium.com/articles/spark-files-and-keeping-track-of-your-ideas-concepts-thoughts/</link>
+      <link>https://thaumatorium.com/articles/spark-files-and-keeping-track-of-your-ideas-concepts-thoughts/</link>
       <pubDate>Sat, 14 Sep 2019 00:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/spark-files-and-keeping-track-of-your-ideas-concepts-thoughts/</guid>
+      <guid>https://thaumatorium.com/articles/spark-files-and-keeping-track-of-your-ideas-concepts-thoughts/</guid>
       <description>&lt;p&gt;For those who don&amp;rsquo;t know what a Spark file is: it&amp;rsquo;s essentially a file (be it in
 Evernote, Google Keep, or in my case, a Markdown text file stored in Dropbox)
 where you can dump random ideas. Once those ideas are recorded, you can review
@@ -108,9 +108,9 @@ revisiting it later is a great way to self-critique.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Haskell's fold functions explained</title>
-      <link>http://thaumatorium.com/articles/haskells-fold-functions-explained/</link>
+      <link>https://thaumatorium.com/articles/haskells-fold-functions-explained/</link>
       <pubDate>Wed, 01 May 2019 00:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/articles/haskells-fold-functions-explained/</guid>
+      <guid>https://thaumatorium.com/articles/haskells-fold-functions-explained/</guid>
       <description>&lt;p&gt;Protip: Use &lt;a href="https://repl.it/"&gt;https://repl.it/&lt;/a&gt; to run your own little test
 programs. Yes, they support other languages than Haskell as well.&lt;/p&gt;
 &lt;p&gt;Haskell&amp;rsquo;s fold functions are Higher Order and Recursive functions. If you&amp;rsquo;ve
@@ -130,9 +130,9 @@ you&amp;rsquo;ll know what that is. These functions take a function, a first/fin
     </item>
     <item>
       <title>Big O Beginner's Guide</title>
-      <link>http://thaumatorium.com/articles/big-o-beginners-guide/</link>
+      <link>https://thaumatorium.com/articles/big-o-beginners-guide/</link>
       <pubDate>Sat, 16 Mar 2019 00:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/articles/big-o-beginners-guide/</guid>
+      <guid>https://thaumatorium.com/articles/big-o-beginners-guide/</guid>
       <description>&lt;h2 id="disclaimer"&gt;
 	&lt;a class="self-link" href="#disclaimer"&gt;
 		Disclaimer
@@ -146,9 +146,9 @@ intuition.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Function Kinds and Function Patterns in Functional Programming</title>
-      <link>http://thaumatorium.com/articles/the-different-types-of-functions-in-functional-programming/</link>
+      <link>https://thaumatorium.com/articles/the-different-types-of-functions-in-functional-programming/</link>
       <pubDate>Mon, 15 Oct 2018 00:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/the-different-types-of-functions-in-functional-programming/</guid>
+      <guid>https://thaumatorium.com/articles/the-different-types-of-functions-in-functional-programming/</guid>
       <description>&lt;p&gt;In functional programming, the term &amp;ldquo;kind&amp;rdquo; can be somewhat overloaded, especially in languages like Haskell. However, in
 this context, we are referring to different shapes of functions and their behaviors. Some of these are truly different
 kinds of functions, while others are simply common patterns or abstractions that you will quickly run into when learning

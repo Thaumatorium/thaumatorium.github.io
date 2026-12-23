@@ -4,7 +4,7 @@
 		<meta charset="utf-8" />
 		<title>Fenêtres | The Thaumatorium</title>
 		<meta name="description" content="Interactive cube simulation inspired by Bali Balo&#39;s Fenêtres CodePen." />
-		<link rel="canonical" href="https://thaumatorium.com/" />
+		<link rel="canonical" href="https://thaumatorium.com/projects/fenetres/" />
 		<meta name="theme-color" content="#800" />
 		<link rel="apple-touch-icon" href="/images/icons-192.png" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,7 +12,7 @@
 		<link rel="icon" href="/images/favicon.svg" />
 		<link rel="stylesheet" href="/styles/main.css?v=3" />
 		<link rel="stylesheet" href="/styles/projects.css?v=3" />
-		<meta property="og:url" content="https://thaumatorium.com/" />
+		<meta property="og:url" content="https://thaumatorium.com/projects/fenetres/" />
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content="Fenêtres" />
 		<meta property="og:description" content="Interactive cube simulation inspired by Bali Balo&#39;s Fenêtres CodePen." />
@@ -351,7 +351,7 @@
 						v.push([-1, 1, 1]);
 						v.push([1, 1, 1]);
 						let eFull = "0-1 1-2 2-3 3-0 4-5 5-6 6-7 7-4 0-5 1-6 2-7 3-4".split(" ");
-						for (let i = eFull.length, ea; i--; ) e.push([+(ea = eFull[i].split("-"))[0], +ea[1]]);
+						for (let i = eFull.length, ea; i--;) e.push([+(ea = eFull[i].split("-"))[0], +ea[1]]);
 						let offset = Math.PI * 0.25,
 							s1 = 0.5 / Math.sqrt(3),
 							s2 = s1 / Math.sqrt(3),
@@ -388,11 +388,11 @@
 								i,
 								l,
 								d;
-							for (d = draws.length; d--; ) {
+							for (d = draws.length; d--;) {
 								let draw = draws[d];
 								let points = [];
 								for (i = 0, l = v.length; i < l; i++) points.push(draw.transform(v[i], rotMatrix));
-								for (i = e.length; i--; ) {
+								for (i = e.length; i--;) {
 									let edge = e[i],
 										p1 = points[edge[0]],
 										p2 = points[edge[1]];
@@ -407,7 +407,7 @@
 							});
 							ctx.lineWidth = 1.2;
 							// ctx.globalCompositeOperation = 'lighter';
-							for (i = allLines.length; i--; ) {
+							for (i = allLines.length; i--;) {
 								l = allLines[i];
 								ctx.strokeStyle = l[5];
 								ctx.beginPath();
@@ -528,7 +528,7 @@
 						// document.addEventListener('mousedown', (e) => e.which === 3 && (paused = paused ? false : transpose33(rotMatrix)));
 						// document.addEventListener('contextmenu', (e) => e.preventDefault());
 						function applyVel() {
-							for (let i = points.length; i--; ) {
+							for (let i = points.length; i--;) {
 								let p = points[i];
 								let vx = (p[0] - p[3]) * friction,
 									vy = (p[1] - p[4]) * friction,
@@ -547,9 +547,9 @@
 						function constraints() {
 							ns = [];
 							// bounds (external cube)
-							for (let i = points.length; i--; ) {
+							for (let i = points.length; i--;) {
 								let p = points[i];
-								for (let j = fs.length; j--; ) {
+								for (let j = fs.length; j--;) {
 									let f = fs[j];
 									let d = dot(p, f) - 1;
 									if (d > 0) {
@@ -567,7 +567,7 @@
 									op = o[1];
 								if (typeof o[0] === "number") {
 									let p = objects[o[0]];
-									for (let j = p.length; j-- > 2; ) {
+									for (let j = p.length; j-- > 2;) {
 										let tri = p[j];
 										let p1 = tri[0],
 											p2 = tri[1],
@@ -576,7 +576,7 @@
 											b = points[p2],
 											c = points[p3];
 										let n = normalize(cross(sub(b, a), sub(c, a)));
-										for (let k = op.length; k--; ) {
+										for (let k = op.length; k--;) {
 											let pt = points[op[k]];
 											let d = dot(sub(pt, a), n);
 											if (d > 0) {
@@ -592,7 +592,7 @@
 								}
 							}
 							// sticks lengths
-							for (let i = sticks.length; i--; ) {
+							for (let i = sticks.length; i--;) {
 								let s = sticks[i],
 									p0 = points[s[0]],
 									p1 = points[s[1]];
@@ -616,14 +616,14 @@
 						function update() {
 							if (!paused) {
 								fs = [];
-								for (let i = fBases.length; i--; ) fs.push(rotateMatrix(fBases[i], rotMatrix));
+								for (let i = fBases.length; i--;) fs.push(rotateMatrix(fBases[i], rotMatrix));
 								applyVel();
-								for (let i = accuracy; i--; ) constraints();
+								for (let i = accuracy; i--;) constraints();
 							}
 							proj = [];
 							lines = [];
 							for (let i = 0, l = points.length; i < l; i++) proj.push(projection(!paused ? points[i] : rotateMatrix(rotateMatrix(points[i], paused), rotMatrix), perspective));
-							for (let i = sticks.length; i--; ) {
+							for (let i = sticks.length; i--;) {
 								let s = sticks[i];
 								if (!s[3]) continue;
 								let a = proj[s[0]],
@@ -659,7 +659,7 @@
 							ctx.lineWidth = 2 / cubeSize;
 							// ctx.strokeStyle = 'white';
 							// ctx.beginPath();
-							for (let i = lines.length; i--; ) {
+							for (let i = lines.length; i--;) {
 								let l = lines[i];
 								ctx.strokeStyle = l[4];
 								ctx.beginPath();
@@ -1142,7 +1142,7 @@
 				©<a href="https://www.youtube.com/watch?v=czgOWmtGVGs" style="text-decoration: none; color: #800">12019</a> – <a id="target-year" href="http://updateyourfooter.com/" style="text-decoration: none; color: #800">12026</a>,
 				<abbr title="Copyright is implicit, almost anywhere in the world! If you want to know more, wikipedia 'Berne Convention'" style="text-decoration: none; color: #800">Thaumatorium</abbr>
 				<p>
-					<sub>Last updated: <time id="updated">2026-05-22</time></sub>
+					<sub>Last updated: <time id="updated">2026-10-22</time></sub>
 				</p>
 			</div>
 			<nav id="profiles"></nav>

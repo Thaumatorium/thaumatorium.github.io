@@ -2,11 +2,11 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>NostraDavid's curated random videos on Thaumatorium</title>
-    <link>http://thaumatorium.com/random-video/</link>
+    <link>https://thaumatorium.com/random-video/</link>
     <description>Recent content in NostraDavid's curated random videos on Thaumatorium</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate/>
-    <atom:link href="http://thaumatorium.com/random-video/index.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://thaumatorium.com/random-video/index.xml" rel="self" type="application/rss+xml"/>
   </channel>
 </rss>

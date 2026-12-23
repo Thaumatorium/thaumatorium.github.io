@@ -4,7 +4,7 @@
 		<meta charset="utf-8" />
 		<title>DERIVABILITY, REDUNDANCY AND CONSISTENCY OF RELATIONS STORED IN LARGE DATA BANKS | The Thaumatorium</title>
 		<meta name="description" content="The OG Relational Model paper; the foundation of Relational Databases" />
-		<link rel="canonical" href="https://thaumatorium.com/" />
+		<link rel="canonical" href="https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/" />
 		<meta name="theme-color" content="#800" />
 		<link rel="apple-touch-icon" href="/images/icons-192.png" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,7 +12,7 @@
 		<link rel="icon" href="/images/favicon.svg" />
 		<link rel="stylesheet" href="/styles/main.css?v=3" />
 		<link rel="stylesheet" href="/styles/projects.css?v=3" />
-		<meta property="og:url" content="https://thaumatorium.com/" />
+		<meta property="og:url" content="https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/" />
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content="DERIVABILITY, REDUNDANCY AND CONSISTENCY OF RELATIONS STORED IN LARGE DATA BANKS" />
 		<meta property="og:description" content="The OG Relational Model paper; the foundation of Relational Databases" />
@@ -52,7 +52,7 @@
 					<span aria-hidden="true">·</span>
 					<time datetime="1969-08-19T00:00:00Z">1969-08-19</time>
 					<span aria-hidden="true">·</span>
-					<span>Updated <time datetime="2026-03-09T14:52:56&#43;01:00">2026-03-09</time></span>
+					<span>Updated <time datetime="2026-10-22T10:51:11&#43;02:00">2026-10-22</time></span>
 					<span aria-hidden="true">·</span>
 					<span>5147 words</span>
 				</p>
@@ -237,8 +237,7 @@
 								</p>
 								<pre>
     P ( <u>supplier</u>, Q ( <u>part</u>, R ( <u>project</u>, <u>quantity</u> ) ) )
-            </pre
-								>
+            </pre>
 								<p class="no-indent">in nested binary notation and, thus, employ 7 names.</p>
 								<h3>3. Operations on Relations</h3>
 								<p>Since relations are sets, all of the usual set operations are applicable to them. Nevertheless, the result may not be a relation; for example, the union of a binary relation and a ternary relation is not a relation.</p>
@@ -260,8 +259,7 @@
 								<p>A selection operator <span class="math">&Pi;</span> is used to obtain any desired permutation, projection, or combination of the two operations. Thus, if L is a list of k indices</p>
 								<pre>
         L = i<sub>1</sub>, i<sub>2</sub>, ..., i<sub>k</sub>
-            </pre
-								>
+            </pre>
 								<p class="no-indent">and R is an n-ary relation (n &ge; k), then <span class="math">&Pi;</span><sub>L</sub>(R) is the k-ary relation whose j<sup>th</sup> column is column i<sub>j</sub> of R (j = 1, 2, ..., k) except that duplication in resulting rows is removed. Consider</p>
 							</section>
 							<section id="page8" aria-label="Page 8">
@@ -284,8 +282,7 @@
 								</p>
 								<pre>
         R&lowast;S = { (a, b, c):R(a, b) &and; S(b, c) }
-            </pre
-								>
+            </pre>
 								<p>where R(a, b) has the value <u>true</u> if (a, b) is a member of R and similarly for S(b, c). It is immediate that</p>
 								<pre>
         <span class="math">&Pi;</span><sub>12</sub>(R&lowast;S) = R
@@ -297,8 +294,7 @@ R ( <u>supplier</u> <u>part</u> )     S ( <u>part</u> <u>project</u> )
        1      1              1      1
        2      1              1      2
        2      2              2      1
-            </pre
-								>
+            </pre>
 								<p class="figure-text">Figure 4: Two Joinable Relations</p>
 							</section>
 							<section id="page9" aria-label="Page 9">
@@ -309,16 +305,14 @@ R&lowast;S ( <u>supplier</u> <u>part</u> <u>project</u> )
           2      1      1
           2      1      2
           2      2      1
-            </pre
-								>
+            </pre>
 								<p class="figure-text">Figure 5: The Natural Join of R with S (from Figure 4)</p>
 								<pre>
 U ( <u>supplier</u> <u>part</u> <u>project</u> )
         1      1      2
         2      1      1
         2      2      1
-            </pre
-								>
+            </pre>
 								<p class="figure-text">Figure 6: Another Join of R with S (from Figure 4)</p>
 								<p>
 									Inspection of these relations reveals an element (element 1) of the domain part (the domain on which the join is to be made) with the property that it possesses more than one relative under R and also under S. It is this element which gives rise to the plurality of joins. Such an element in the
@@ -366,8 +360,7 @@ U ( <u>supplier</u> <u>part</u> <u>project</u> )
         1 a           a d           d 1
         2 a           a e           d 2
         2 b           b e           e 2
-            </pre
-								>
+            </pre>
 								<p class="figure-text">Figure 7: Binary Relations with a Plurality of Cyclic 3-Joins</p>
 								<pre>
     U ( <u>s</u> <u>p</u> <u>j</u> )     U&prime; ( <u>s</u> <u>p</u> <u>j</u> )
@@ -375,27 +368,23 @@ U ( <u>supplier</u> <u>part</u> <u>project</u> )
         2 a e            2 a e
         2 b d            2 b e
         2 b e            2 b d
-            </pre
-								>
+            </pre>
 								<p class="figure-text">Figure 8: Two Cyclic 3-Joins of the Relations in Figure 7</p>
 								<p>The natural linear 3-join of three binary relations R, S, T is given by</p>
 								<pre>
     R&lowast;S&lowast;T = {(a, b, e, d):R(a, b) &and; S(b, c) &and; T(c, d)}
-            </pre
-								>
+            </pre>
 								<p class="no-indent">
 									where parentheses are not needed on the left hand side because the natural 2-join (&lowast;) is associative. To obtain the cyclic counterpart, we introduce the operator &gamma; which produces a relation of degree n-1 from a relation of degree n by tying its ends together. Thus, if R is an n-ary
 									relation
 								</p>
 								<pre>
 &gamma;(R) = { (a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>n-1</sub>):R(a<sub>1</sub>, a<sub>2</sub>, ..., a<sub>n-1</sub>, a<sub>n</sub>) &and; a<sub>n</sub> = a<sub>1</sub> }
-            </pre
-								>
+            </pre>
 								<p class="no-indent">We may now represent the natural cyclic 3-join of R, S, T by the expression</p>
 								<pre>
         &gamma;(R&lowast;S&lowast;T)
-            </pre
-								>
+            </pre>
 							</section>
 							<section id="page11" aria-label="Page 11">
 								<p>
@@ -427,8 +416,7 @@ U ( <u>supplier</u> <u>part</u> <u>project</u> )
                  1        2
                  2        1
                  2        2
-            </pre
-								>
+            </pre>
 								<p class="figure-text">Figure 9: The Natural Composition of R with S (from Figure 4)</p>
 							</section>
 							<section id="page12" aria-label="Page 12">
@@ -436,8 +424,7 @@ U ( <u>supplier</u> <u>part</u> <u>project</u> )
     T ( <u>project</u> <u>supplier</u> )
            1       2
            2       1
-            </pre
-								>
+            </pre>
 								<p class="figure-text">Figure 10: Another Composition of R with S (from Figure 4)</p>
 								<p>
 									When two or more joins exist, the number of distinct compositions may be as few as one or as many as the number of distinct joins. Figure 11 shows an example of two relations which have several joins but only one composition. Note that the ambiguity of point c is lost in composing R with S, because of
@@ -514,8 +501,7 @@ U ( <u>supplier</u> <u>part</u> <u>project</u> )
                  one supplier to project j
         T(j, s)  project j is supplied at least
                  one kind of part by supplier s
-            </pre
-								>
+            </pre>
 								<p>
 									All three relations are complex&ast; relations with the possibility of points of ambiguity occurring from time to time in the potential joining of any two. Hence, none of them is derivable from the other two. However, constraints do exist between them, since each is a projection of some cyclic join of
 									the three of them. Thus, this set of relations possesses a weak redundancy.
@@ -567,6 +553,11 @@ U ( <u>supplier</u> <u>part</u> <u>project</u> )
 					<h2 id="recent-changes-title">Recent changes</h2>
 					<ol>
 						<li>
+							<time datetime="2026-10-22">2026-10-22</time>
+							<code>0326b83</code>
+							<span>vscode: settings</span>
+						</li>
+						<li>
 							<time datetime="2026-03-09">2026-03-09</time>
 							<code>7c80a18</code>
 							<span>format all files with oxfmt (quite the restructure lmao</span>
@@ -585,11 +576,6 @@ U ( <u>supplier</u> <u>part</u> <u>project</u> )
 							<time datetime="2024-07-23">2024-07-23</time>
 							<code>c0d3cba</code>
 							<span>fix Codd&#39;s papers</span>
-						</li>
-						<li>
-							<time datetime="2024-07-23">2024-07-23</time>
-							<code>eb01d52</code>
-							<span>improve the papers-od-Codd page quite a bit</span>
 						</li>
 					</ol>
 				</section>
@@ -632,7 +618,7 @@ U ( <u>supplier</u> <u>part</u> <u>project</u> )
 				©<a href="https://www.youtube.com/watch?v=czgOWmtGVGs" style="text-decoration: none; color: #800">12019</a> – <a id="target-year" href="http://updateyourfooter.com/" style="text-decoration: none; color: #800">12026</a>,
 				<abbr title="Copyright is implicit, almost anywhere in the world! If you want to know more, wikipedia 'Berne Convention'" style="text-decoration: none; color: #800">Thaumatorium</abbr>
 				<p>
-					<sub>Last updated: <time id="updated">2026-03-09</time></sub>
+					<sub>Last updated: <time id="updated">2026-10-22</time></sub>
 				</p>
 			</div>
 			<nav id="profiles"></nav>

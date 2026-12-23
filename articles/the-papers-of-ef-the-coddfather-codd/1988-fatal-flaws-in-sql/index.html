@@ -4,7 +4,7 @@
 		<meta charset="utf-8" />
 		<title>Fatal Flaws in SQL | The Thaumatorium</title>
 		<meta name="description" content="This paper analyzes the inherent limitations and weaknesses in SQL as a language for managing relational databases, highlighting areas where it falls short of the principles of the relational model." />
-		<link rel="canonical" href="https://thaumatorium.com/" />
+		<link rel="canonical" href="https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/" />
 		<meta name="theme-color" content="#800" />
 		<link rel="apple-touch-icon" href="/images/icons-192.png" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -12,7 +12,7 @@
 		<link rel="icon" href="/images/favicon.svg" />
 		<link rel="stylesheet" href="/styles/main.css?v=3" />
 		<link rel="stylesheet" href="/styles/projects.css?v=3" />
-		<meta property="og:url" content="https://thaumatorium.com/" />
+		<meta property="og:url" content="https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/" />
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content="Fatal Flaws in SQL" />
 		<meta property="og:description" content="This paper analyzes the inherent limitations and weaknesses in SQL as a language for managing relational databases, highlighting areas where it falls short of the principles of the relational model." />
@@ -52,7 +52,7 @@
 					<span aria-hidden="true">·</span>
 					<time datetime="1988-08-15T00:00:00Z">1988-08-15</time>
 					<span aria-hidden="true">·</span>
-					<span>Updated <time datetime="2026-03-09T14:52:56&#43;01:00">2026-03-09</time></span>
+					<span>Updated <time datetime="2026-10-22T10:51:11&#43;02:00">2026-10-22</time></span>
 					<span aria-hidden="true">·</span>
 					<span>5541 words</span>
 				</p>
@@ -162,8 +162,7 @@ R(A B C)    S(D E)
  a3 1 c2     d3 2
  a4 2 c2
  a5 2 c1
-            </pre
-							>
+            </pre>
 							<p>Taking the projection R[B,C] first, and retaining duplicate rows, we obtain the result shown below. Then, let us take the equi-join of this relation with S comparing column B with column E, permitting duplicate rows in the operands, but not in the result.</p>
 							<pre>
 R[B,C] (B C)    R[B,C][B=E] S(B  C D  E)
@@ -173,8 +172,7 @@ R[B,C] (B C)    R[B,C][B=E] S(B  C D  E)
         2 c2                  1 c2 d2 1
         2 c1                  2 c2 d3 2
                               2 c1 d3 2
-            </pre
-							>
+            </pre>
 							<p>Now, let us reverse the sequence of operators, executing the equi-join first to generate relation T and then executing the projection of T onto B,C,D,E.</p>
 							<pre>
 R[B=E] S(A B C D E)    T(B  C  D E)
@@ -186,8 +184,7 @@ R[B=E] S(A B C D E)    T(B  C  D E)
         a3 c2 d2 1       1 c2 d2 1
         a4 c2 d3 2       2 c2 d3 2
         a5 c1 d3 2       2 c1 d3 2
-            </pre
-							>
+            </pre>
 							<p>
 								The final result has eight rows, including two cases of duplicate rows. Clearly, when duplicates are permitted, the result obtained by executing the projection first and then the join is different from that obtained by executing the join first and then the projection. If duplicate rows had not been
 								permitted, the results would have been the same as one another, whichever sequence of relational operators was adopted. What this example shows is that changing the sequence in which relational operators are executed can yield different results if the DBMS permits duplicate rows within a relation.
@@ -209,8 +206,7 @@ R[B=E] S(A B C D E)    T(B  C  D E)
 							<p>In case you think this is just an isolated example, let us look at a quite different example involving three simple relations, each concerned with employees, first their names, second their qualifications, and third their ages:</p>
 							<pre>
 E1(E# ENAME) E2(E# QUAL) E3(E# AGE)
-            </pre
-							>
+            </pre>
 							<p>
 								As usual, E# stands for employee serial number. Using SQL we can find the names of employees who have the degree PhD or whose age is at least 50 (or who satisfy both conditions). One of the distinct ways in which this query can be expressed in SQL involves using logical OR. Another way involves using
 								UNION on the serial numbers for employees that satisfy each of the conditions. These two approaches should always yield the same result, but do they? The answer is that, if one is using SQL, it depends on when and in what context the user requests that duplicate rows be retained or eliminated. If UNION
@@ -257,8 +253,7 @@ EMP(E# ECITY)    WAREHOUSE(WNAME WCITY)
     E3   C                  W2     D
                             W3     C
                             W4     E
-            </pre
-							>
+            </pre>
 							<p>
 								EMP is intended to list all the employees by employee serial number and city in which the employee lives; and WAREHOUSE is intended to list all warehouses by serial number and city where located. Suppose we wish to find each employee name and the city he or she lives in whenever that city is one in
 								which the company has a warehouse. One might reasonably expect that this query could be handled equally well either by an equi-join or by a nesting that uses the IN term as follows:
@@ -269,8 +264,7 @@ From EMP,          From EMP
     WAREHOUSE      Where ECITY in
 Where                  Select WCITY
     ECITY=WCITY        From WAREHOUSE
-            </pre
-							>
+            </pre>
 							<p>The results obtained, however, are not identical:</p>
 							<pre>
 E# ECITY    E# ECITY
@@ -278,8 +272,7 @@ E# ECITY    E# ECITY
 E1 A        E1 A
 E1 A        E3 C
 E3 C
-            </pre
-							>
+            </pre>
 							<p>Once again we have a problem that arises, in part, from permitting duplicate rows.</p>
 							<p>
 								This case, however, is somewhat more complicated. Whenever the DBMS encounters a query in nested form, it needs to transform such a query into a nonnested form in order to simplify the optimizer’s task. Some excellent work on this has been done by Won Kim, R.A. Ganski, and H.K.T. Wong. However, there
@@ -305,8 +298,7 @@ Select E#, ECITY, ESTATE
 From EMP
 Where (ECITY, ESTATE) in
     Select (WCITY, WSTATE) from WAREHOUSE
-            </pre
-							>
+            </pre>
 							<p>
 								The DBMS refuses to handle this query, even though it is just like the original, except that in this case the IN clause involves a combination of columns instead of a single column. To a user, this seems totally inappropriate behavior for a DBMS. DB2’s ability to concatenate the name of a city with the
 								name of a state can be used to alter this query into an executable one. However, this is neither a general nor a natural solution to the problem.
@@ -317,8 +309,7 @@ Select E#, ECITY, WNAME, WCITY
 From EMP, WAREHOUSE
 Where ECITY in
     Select WCITY from WAREHOUSE
-            </pre
-							>
+            </pre>
 							<p>This time the DBMS yields the Cartesian product of EMP with WAREHOUSE, except for rows that contain the cities that fail to qualify are excluded. This is clearly not what was requested. Like the previous example, this kind of surprise is the hallmark of a poorly designed language.</p>
 							<p>
 								When the prototype System R was passed from IBM Research to the product developers, the question of SQL’s translatability from a nested query to a non-nested version had not been investigated. Subsequently, the product development divisions found the problem too difficult to handle in its optimizer. As
@@ -375,8 +366,7 @@ P | NOT P    P OR Q |   Q      P AND Q |    Q
 t |     f         t | t t t          t | t m f
 m |     m    P    m | t m m    P     m | m m f
 f |     t         f | t m f          f | f f f
-            </pre
-							>
+            </pre>
 							<p>
 								When an entire condition based on three-valued, first-order predicate logic is evaluated, the result can be any one of the three possibilities TRUE, MAYBE, or FALSE. If such a condition is part of a query that does not include the MAYBE qualifier, the result consists of all the cases in which the
 								complete condition evaluates to TRUE, and no other cases.
@@ -459,6 +449,11 @@ f |     t         f | t m f          f | f f f
 					<h2 id="recent-changes-title">Recent changes</h2>
 					<ol>
 						<li>
+							<time datetime="2026-10-22">2026-10-22</time>
+							<code>0326b83</code>
+							<span>vscode: settings</span>
+						</li>
+						<li>
 							<time datetime="2026-03-09">2026-03-09</time>
 							<code>7c80a18</code>
 							<span>format all files with oxfmt (quite the restructure lmao</span>
@@ -477,11 +472,6 @@ f |     t         f | t m f          f | f f f
 							<time datetime="2024-07-23">2024-07-23</time>
 							<code>c0d3cba</code>
 							<span>fix Codd&#39;s papers</span>
-						</li>
-						<li>
-							<time datetime="2024-07-23">2024-07-23</time>
-							<code>eb01d52</code>
-							<span>improve the papers-od-Codd page quite a bit</span>
 						</li>
 					</ol>
 				</section>
@@ -524,7 +514,7 @@ f |     t         f | t m f          f | f f f
 				©<a href="https://www.youtube.com/watch?v=czgOWmtGVGs" style="text-decoration: none; color: #800">12019</a> – <a id="target-year" href="http://updateyourfooter.com/" style="text-decoration: none; color: #800">12026</a>,
 				<abbr title="Copyright is implicit, almost anywhere in the world! If you want to know more, wikipedia 'Berne Convention'" style="text-decoration: none; color: #800">Thaumatorium</abbr>
 				<p>
-					<sub>Last updated: <time id="updated">2026-03-09</time></sub>
+					<sub>Last updated: <time id="updated">2026-10-22</time></sub>
 				</p>
 			</div>
 			<nav id="profiles"></nav>

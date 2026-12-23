@@ -2,17 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>The Papers of E.F. "The Coddfather" Codd on Thaumatorium</title>
-    <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/</link>
+    <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/</link>
     <description>Recent content in The Papers of E.F. "The Coddfather" Codd on Thaumatorium</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 04 Apr 2026 15:54:43 +0200</lastBuildDate>
-    <atom:link href="http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/index.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 22 Oct 2026 10:51:11 +0200</lastBuildDate>
+    <atom:link href="https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/index.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Fatal Flaws in SQL</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/</link>
       <pubDate>Mon, 15 Aug 1988 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/</guid>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;
 	&lt;head&gt;
@@ -73,9 +73,9 @@
     </item>
     <item>
       <title>Does your DBMS run by the rules?</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985b-does-your-dmbs-run-by-the-rules/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985b-does-your-dmbs-run-by-the-rules/</link>
       <pubDate>Mon, 21 Oct 1985 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985b-does-your-dmbs-run-by-the-rules/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985b-does-your-dmbs-run-by-the-rules/</guid>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;
 	&lt;head&gt;
@@ -188,9 +188,9 @@
     </item>
     <item>
       <title>Is your DBMS really relational?</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985a-is-your-dbms-really-relational/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985a-is-your-dbms-really-relational/</link>
       <pubDate>Mon, 14 Oct 1985 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985a-is-your-dbms-really-relational/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985a-is-your-dbms-really-relational/</guid>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;
 	&lt;head&gt;
@@ -244,9 +244,9 @@
     </item>
     <item>
       <title>FURTHER NORMALIZATION OF THE DATA BASE RELATIONAL MODEL</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/</link>
       <pubDate>Tue, 31 Aug 1971 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/</guid>
       <description>&lt;h1 id="further-normalization-of-the-data-base-relational-model"&gt;
 	&lt;a class="self-link" href="#further-normalization-of-the-data-base-relational-model"&gt;
 		FURTHER NORMALIZATION OF THE DATA BASE RELATIONAL MODEL
@@ -265,9 +265,9 @@ San Jose, California&lt;/p&gt;
     </item>
     <item>
       <title>DERIVABILITY, REDUNDANCY AND CONSISTENCY OF RELATIONS STORED IN LARGE DATA BANKS</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/</link>
       <pubDate>Tue, 19 Aug 1969 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/</guid>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;
 	&lt;head&gt;

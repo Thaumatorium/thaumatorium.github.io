@@ -2,17 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>NostraDavid's Projects on Thaumatorium</title>
-    <link>http://thaumatorium.com/projects/</link>
+    <link>https://thaumatorium.com/projects/</link>
     <description>Recent content in NostraDavid's Projects on Thaumatorium</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 23 Jun 2026 09:04:43 +0200</lastBuildDate>
-    <atom:link href="http://thaumatorium.com/projects/index.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 22 Oct 2026 10:51:11 +0200</lastBuildDate>
+    <atom:link href="https://thaumatorium.com/projects/index.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>HyperText Token Killer</title>
-      <link>http://thaumatorium.com/projects/hypertext-token-killer/</link>
+      <link>https://thaumatorium.com/projects/hypertext-token-killer/</link>
       <pubDate>Mon, 22 Jun 2026 00:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/hypertext-token-killer/</guid>
+      <guid>https://thaumatorium.com/projects/hypertext-token-killer/</guid>
       <description>&lt;section class="html-cleaner-page" aria-labelledby="html-cleaner-title"&gt;
 	&lt;style&gt;
 		.html-cleaner-page {
@@ -436,9 +436,9 @@
     </item>
     <item>
       <title>The Honest Page</title>
-      <link>http://thaumatorium.com/projects/honest-page/</link>
+      <link>https://thaumatorium.com/projects/honest-page/</link>
       <pubDate>Fri, 29 May 2026 12:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/honest-page/</guid>
+      <guid>https://thaumatorium.com/projects/honest-page/</guid>
       <description>&lt;link rel="stylesheet" href="styles.css" /&gt;
 
 &lt;div class="honest-page"&gt;
@@ -484,9 +484,9 @@
     </item>
     <item>
       <title>KVK Address Density Risk Signals</title>
-      <link>http://thaumatorium.com/projects/kvk-address-density/</link>
+      <link>https://thaumatorium.com/projects/kvk-address-density/</link>
       <pubDate>Tue, 26 May 2026 12:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/kvk-address-density/</guid>
+      <guid>https://thaumatorium.com/projects/kvk-address-density/</guid>
       <description>&lt;link rel="stylesheet" href="styles.css" /&gt;
 
 &lt;div class="kvk-density-page"&gt;
@@ -550,9 +550,9 @@
     </item>
     <item>
       <title>Housing Heatmap</title>
-      <link>http://thaumatorium.com/projects/housing-heatmap/</link>
+      <link>https://thaumatorium.com/projects/housing-heatmap/</link>
       <pubDate>Sun, 03 May 2026 21:42:57 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/housing-heatmap/</guid>
+      <guid>https://thaumatorium.com/projects/housing-heatmap/</guid>
       <description>&lt;link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" /&gt;
 &lt;script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"&gt;&lt;/script&gt;
 
@@ -864,9 +864,9 @@
     </item>
     <item>
       <title>Jargon Files</title>
-      <link>http://thaumatorium.com/projects/jargon-files/</link>
+      <link>https://thaumatorium.com/projects/jargon-files/</link>
       <pubDate>Wed, 08 Apr 2026 23:45:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/jargon-files/</guid>
+      <guid>https://thaumatorium.com/projects/jargon-files/</guid>
       <description>&lt;div class="jargon-page"&gt;
 	&lt;style&gt;
 		.jargon-page {
@@ -1097,9 +1097,9 @@
     </item>
     <item>
       <title>Inventing on Principle Notebook</title>
-      <link>http://thaumatorium.com/projects/inventing-on-principle-notebook/</link>
+      <link>https://thaumatorium.com/projects/inventing-on-principle-notebook/</link>
       <pubDate>Sun, 02 Nov 2025 12:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/projects/inventing-on-principle-notebook/</guid>
+      <guid>https://thaumatorium.com/projects/inventing-on-principle-notebook/</guid>
       <description>&lt;div class="iop-page"&gt;
 	&lt;link rel="stylesheet" href="notebook.css" /&gt;
 
@@ -1121,9 +1121,9 @@
     </item>
     <item>
       <title>Queueing System Simulation</title>
-      <link>http://thaumatorium.com/projects/queueing-simulation/</link>
+      <link>https://thaumatorium.com/projects/queueing-simulation/</link>
       <pubDate>Sat, 01 Nov 2025 21:47:42 +0100</pubDate>
-      <guid>http://thaumatorium.com/projects/queueing-simulation/</guid>
+      <guid>https://thaumatorium.com/projects/queueing-simulation/</guid>
       <description>&lt;div class="queue-sim-page"&gt;
 	&lt;style&gt;
 		.queue-sim-page {
@@ -1485,9 +1485,9 @@
     </item>
     <item>
       <title>Warcraft Game Loop</title>
-      <link>http://thaumatorium.com/projects/warcraft-game-loop/</link>
+      <link>https://thaumatorium.com/projects/warcraft-game-loop/</link>
       <pubDate>Sat, 01 Nov 2025 12:43:42 +0100</pubDate>
-      <guid>http://thaumatorium.com/projects/warcraft-game-loop/</guid>
+      <guid>https://thaumatorium.com/projects/warcraft-game-loop/</guid>
       <description>&lt;div class="warcraft-loop-page"&gt;
 	&lt;style&gt;
 		.warcraft-loop-page {
@@ -1629,9 +1629,9 @@
     </item>
     <item>
       <title>Regex to NFA/DFA Visualizer</title>
-      <link>http://thaumatorium.com/projects/regex2fa/</link>
+      <link>https://thaumatorium.com/projects/regex2fa/</link>
       <pubDate>Thu, 05 Jun 2025 12:22:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/regex2fa/</guid>
+      <guid>https://thaumatorium.com/projects/regex2fa/</guid>
       <description>&lt;section class="regex2fa-page"&gt;
 	&lt;style&gt;
 		.regex2fa-page {
@@ -1824,9 +1824,9 @@
     </item>
     <item>
       <title>Fenêtres</title>
-      <link>http://thaumatorium.com/projects/fenetres/</link>
+      <link>https://thaumatorium.com/projects/fenetres/</link>
       <pubDate>Tue, 14 Jul 2020 00:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/projects/fenetres/</guid>
+      <guid>https://thaumatorium.com/projects/fenetres/</guid>
       <description>&lt;div class="fenetres-page"&gt;
 	&lt;style&gt;
 		.fenetres-page {
@@ -2144,7 +2144,7 @@
 			v.push([-1, 1, 1]);
 			v.push([1, 1, 1]);
 			let eFull = "0-1 1-2 2-3 3-0 4-5 5-6 6-7 7-4 0-5 1-6 2-7 3-4".split(" ");
-			for (let i = eFull.length, ea; i--; ) e.push([+(ea = eFull[i].split("-"))[0], +ea[1]]);
+			for (let i = eFull.length, ea; i--;) e.push([+(ea = eFull[i].split("-"))[0], +ea[1]]);
 			let offset = Math.PI * 0.25,
 				s1 = 0.5 / Math.sqrt(3),
 				s2 = s1 / Math.sqrt(3),
@@ -2181,11 +2181,11 @@
 					i,
 					l,
 					d;
-				for (d = draws.length; d--; ) {
+				for (d = draws.length; d--;) {
 					let draw = draws[d];
 					let points = [];
 					for (i = 0, l = v.length; i &lt; l; i++) points.push(draw.transform(v[i], rotMatrix));
-					for (i = e.length; i--; ) {
+					for (i = e.length; i--;) {
 						let edge = e[i],
 							p1 = points[edge[0]],
 							p2 = points[edge[1]];
@@ -2200,7 +2200,7 @@
 				});
 				ctx.lineWidth = 1.2;
 				// ctx.globalCompositeOperation = 'lighter';
-				for (i = allLines.length; i--; ) {
+				for (i = allLines.length; i--;) {
 					l = allLines[i];
 					ctx.strokeStyle = l[5];
 					ctx.beginPath();
@@ -2326,7 +2326,7 @@
 			// document.addEventListener('mousedown', (e) =&gt; e.which === 3 &amp;&amp; (paused = paused ? false : transpose33(rotMatrix)));
 			// document.addEventListener('contextmenu', (e) =&gt; e.preventDefault());
 			function applyVel() {
-				for (let i = points.length; i--; ) {
+				for (let i = points.length; i--;) {
 					let p = points[i];
 					let vx = (p[0] - p[3]) * friction,
 						vy = (p[1] - p[4]) * friction,
@@ -2345,9 +2345,9 @@
 			function constraints() {
 				ns = [];
 				// bounds (external cube)
-				for (let i = points.length; i--; ) {
+				for (let i = points.length; i--;) {
 					let p = points[i];
-					for (let j = fs.length; j--; ) {
+					for (let j = fs.length; j--;) {
 						let f = fs[j];
 						let d = dot(p, f) - 1;
 						if (d &gt; 0) {
@@ -2365,7 +2365,7 @@
 						op = o[1];
 					if (typeof o[0] === "number") {
 						let p = objects[o[0]];
-						for (let j = p.length; j-- &gt; 2; ) {
+						for (let j = p.length; j-- &gt; 2;) {
 							let tri = p[j];
 							let p1 = tri[0],
 								p2 = tri[1],
@@ -2374,7 +2374,7 @@
 								b = points[p2],
 								c = points[p3];
 							let n = normalize(cross(sub(b, a), sub(c, a)));
-							for (let k = op.length; k--; ) {
+							for (let k = op.length; k--;) {
 								let pt = points[op[k]];
 								let d = dot(sub(pt, a), n);
 								if (d &gt; 0) {
@@ -2390,7 +2390,7 @@
 					}
 				}
 				// sticks lengths
-				for (let i = sticks.length; i--; ) {
+				for (let i = sticks.length; i--;) {
 					let s = sticks[i],
 						p0 = points[s[0]],
 						p1 = points[s[1]];
@@ -2414,14 +2414,14 @@
 			function update() {
 				if (!paused) {
 					fs = [];
-					for (let i = fBases.length; i--; ) fs.push(rotateMatrix(fBases[i], rotMatrix));
+					for (let i = fBases.length; i--;) fs.push(rotateMatrix(fBases[i], rotMatrix));
 					applyVel();
-					for (let i = accuracy; i--; ) constraints();
+					for (let i = accuracy; i--;) constraints();
 				}
 				proj = [];
 				lines = [];
 				for (let i = 0, l = points.length; i &lt; l; i++) proj.push(projection(!paused ? points[i] : rotateMatrix(rotateMatrix(points[i], paused), rotMatrix), perspective));
-				for (let i = sticks.length; i--; ) {
+				for (let i = sticks.length; i--;) {
 					let s = sticks[i];
 					if (!s[3]) continue;
 					let a = proj[s[0]],
@@ -2458,7 +2458,7 @@
 				ctx.lineWidth = 2 / cubeSize;
 				// ctx.strokeStyle = 'white';
 				// ctx.beginPath();
-				for (let i = lines.length; i--; ) {
+				for (let i = lines.length; i--;) {
 					let l = lines[i];
 					ctx.strokeStyle = l[4];
 					ctx.beginPath();
@@ -2903,9 +2903,9 @@
     </item>
     <item>
       <title>Maze Solver</title>
-      <link>http://thaumatorium.com/projects/maze/</link>
+      <link>https://thaumatorium.com/projects/maze/</link>
       <pubDate>Thu, 18 Jun 2020 20:07:58 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/maze/</guid>
+      <guid>https://thaumatorium.com/projects/maze/</guid>
       <description>&lt;section class="maze-page"&gt;
 	&lt;link rel="stylesheet" href="maze.css" /&gt;
 	&lt;h2&gt;Maze solver 2.0&lt;/h2&gt;

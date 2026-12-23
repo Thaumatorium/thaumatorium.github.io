@@ -2,11 +2,11 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>Dutch Summer/Winter Time Simulation on Thaumatorium</title>
-    <link>http://thaumatorium.com/projects/dutch-time-simulation/</link>
+    <link>https://thaumatorium.com/projects/dutch-time-simulation/</link>
     <description>Recent content in Dutch Summer/Winter Time Simulation on Thaumatorium</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate/>
-    <atom:link href="http://thaumatorium.com/projects/dutch-time-simulation/index.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://thaumatorium.com/projects/dutch-time-simulation/index.xml" rel="self" type="application/rss+xml"/>
   </channel>
 </rss>

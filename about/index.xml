@@ -2,11 +2,11 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>About on Thaumatorium</title>
-    <link>http://thaumatorium.com/about/</link>
+    <link>https://thaumatorium.com/about/</link>
     <description>Recent content in About on Thaumatorium</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate/>
-    <atom:link href="http://thaumatorium.com/about/index.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://thaumatorium.com/about/index.xml" rel="self" type="application/rss+xml"/>
   </channel>
 </rss>

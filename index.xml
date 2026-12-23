@@ -2,17 +2,17 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>NostraDavid's handcrafted website on Thaumatorium</title>
-    <link>http://thaumatorium.com/</link>
+    <link>https://thaumatorium.com/</link>
     <description>Recent content in NostraDavid's handcrafted website on Thaumatorium</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 23 Jun 2026 09:04:43 +0200</lastBuildDate>
-    <atom:link href="http://thaumatorium.com/index.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Thu, 22 Oct 2026 10:51:11 +0200</lastBuildDate>
+    <atom:link href="https://thaumatorium.com/index.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>HyperText Token Killer</title>
-      <link>http://thaumatorium.com/projects/hypertext-token-killer/</link>
+      <link>https://thaumatorium.com/projects/hypertext-token-killer/</link>
       <pubDate>Mon, 22 Jun 2026 00:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/hypertext-token-killer/</guid>
+      <guid>https://thaumatorium.com/projects/hypertext-token-killer/</guid>
       <description>&lt;section class="html-cleaner-page" aria-labelledby="html-cleaner-title"&gt;
 	&lt;style&gt;
 		.html-cleaner-page {
@@ -436,9 +436,9 @@
     </item>
     <item>
       <title>The Honest Page</title>
-      <link>http://thaumatorium.com/projects/honest-page/</link>
+      <link>https://thaumatorium.com/projects/honest-page/</link>
       <pubDate>Fri, 29 May 2026 12:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/honest-page/</guid>
+      <guid>https://thaumatorium.com/projects/honest-page/</guid>
       <description>&lt;link rel="stylesheet" href="styles.css" /&gt;
 
 &lt;div class="honest-page"&gt;
@@ -484,9 +484,9 @@
     </item>
     <item>
       <title>KVK Address Density Risk Signals</title>
-      <link>http://thaumatorium.com/projects/kvk-address-density/</link>
+      <link>https://thaumatorium.com/projects/kvk-address-density/</link>
       <pubDate>Tue, 26 May 2026 12:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/kvk-address-density/</guid>
+      <guid>https://thaumatorium.com/projects/kvk-address-density/</guid>
       <description>&lt;link rel="stylesheet" href="styles.css" /&gt;
 
 &lt;div class="kvk-density-page"&gt;
@@ -550,9 +550,9 @@
     </item>
     <item>
       <title>Housing Heatmap</title>
-      <link>http://thaumatorium.com/projects/housing-heatmap/</link>
+      <link>https://thaumatorium.com/projects/housing-heatmap/</link>
       <pubDate>Sun, 03 May 2026 21:42:57 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/housing-heatmap/</guid>
+      <guid>https://thaumatorium.com/projects/housing-heatmap/</guid>
       <description>&lt;link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" /&gt;
 &lt;script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"&gt;&lt;/script&gt;
 
@@ -864,9 +864,9 @@
     </item>
     <item>
       <title>Jargon Files</title>
-      <link>http://thaumatorium.com/projects/jargon-files/</link>
+      <link>https://thaumatorium.com/projects/jargon-files/</link>
       <pubDate>Wed, 08 Apr 2026 23:45:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/jargon-files/</guid>
+      <guid>https://thaumatorium.com/projects/jargon-files/</guid>
       <description>&lt;div class="jargon-page"&gt;
 	&lt;style&gt;
 		.jargon-page {
@@ -1097,9 +1097,9 @@
     </item>
     <item>
       <title>Will the Real Ascii Table please stand up?</title>
-      <link>http://thaumatorium.com/articles/real-ascii-table/</link>
+      <link>https://thaumatorium.com/articles/real-ascii-table/</link>
       <pubDate>Sun, 08 Mar 2026 14:54:40 +0100</pubDate>
-      <guid>http://thaumatorium.com/articles/real-ascii-table/</guid>
+      <guid>https://thaumatorium.com/articles/real-ascii-table/</guid>
       <description>&lt;p&gt;Most ASCII tables are formatted in a way that hides the interesting part: ASCII is a 7-bit layout with structure, not
 just a list of characters.&lt;/p&gt;
 &lt;p&gt;If you split the table by the top 2 bits, and use the lower 5 bits as the row index, the design suddenly becomes
@@ -1114,9 +1114,9 @@ obvious:&lt;/p&gt;
     </item>
     <item>
       <title>Inventing on Principle Notebook</title>
-      <link>http://thaumatorium.com/projects/inventing-on-principle-notebook/</link>
+      <link>https://thaumatorium.com/projects/inventing-on-principle-notebook/</link>
       <pubDate>Sun, 02 Nov 2025 12:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/projects/inventing-on-principle-notebook/</guid>
+      <guid>https://thaumatorium.com/projects/inventing-on-principle-notebook/</guid>
       <description>&lt;div class="iop-page"&gt;
 	&lt;link rel="stylesheet" href="notebook.css" /&gt;
 
@@ -1138,9 +1138,9 @@ obvious:&lt;/p&gt;
     </item>
     <item>
       <title>Queueing System Simulation</title>
-      <link>http://thaumatorium.com/projects/queueing-simulation/</link>
+      <link>https://thaumatorium.com/projects/queueing-simulation/</link>
       <pubDate>Sat, 01 Nov 2025 21:47:42 +0100</pubDate>
-      <guid>http://thaumatorium.com/projects/queueing-simulation/</guid>
+      <guid>https://thaumatorium.com/projects/queueing-simulation/</guid>
       <description>&lt;div class="queue-sim-page"&gt;
 	&lt;style&gt;
 		.queue-sim-page {
@@ -1502,9 +1502,9 @@ obvious:&lt;/p&gt;
     </item>
     <item>
       <title>Warcraft Game Loop</title>
-      <link>http://thaumatorium.com/projects/warcraft-game-loop/</link>
+      <link>https://thaumatorium.com/projects/warcraft-game-loop/</link>
       <pubDate>Sat, 01 Nov 2025 12:43:42 +0100</pubDate>
-      <guid>http://thaumatorium.com/projects/warcraft-game-loop/</guid>
+      <guid>https://thaumatorium.com/projects/warcraft-game-loop/</guid>
       <description>&lt;div class="warcraft-loop-page"&gt;
 	&lt;style&gt;
 		.warcraft-loop-page {
@@ -1646,9 +1646,9 @@ obvious:&lt;/p&gt;
     </item>
     <item>
       <title>Programming Logic Is Quaternary Not Binary (Tony Hoare did nothing wrong)</title>
-      <link>http://thaumatorium.com/articles/programming-logic-is-quaternary-not-binary/</link>
+      <link>https://thaumatorium.com/articles/programming-logic-is-quaternary-not-binary/</link>
       <pubDate>Sat, 23 Aug 2025 14:31:07 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/programming-logic-is-quaternary-not-binary/</guid>
+      <guid>https://thaumatorium.com/articles/programming-logic-is-quaternary-not-binary/</guid>
       <description>&lt;p&gt;Alternative titles:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&amp;ldquo;Tony Hoare did nothing wrong - in fact, he didn&amp;rsquo;t go far enough&amp;rdquo;&lt;/li&gt;
@@ -1666,9 +1666,9 @@ and last but not least Lua.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Dutch murders between 2017-2021</title>
-      <link>http://thaumatorium.com/articles/dutch-murder-2017-2021/</link>
+      <link>https://thaumatorium.com/articles/dutch-murder-2017-2021/</link>
       <pubDate>Thu, 21 Aug 2025 23:28:52 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/dutch-murder-2017-2021/</guid>
+      <guid>https://thaumatorium.com/articles/dutch-murder-2017-2021/</guid>
       <description>&lt;p&gt;The Dutch government (OCW - Onderwijs, Cultuur en Wetenschap) has been making &lt;a href="https://www.ocwincijfers.nl/sectoren/emancipatie/sociale-veiligheid/sociale-veiligheid"&gt;this one chart&lt;/a&gt; available, which bothers me.&lt;/p&gt;
 &lt;p&gt;Here is my version (using the same data) - the self-documented code can be found &lt;a href="./relative_code.py"&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img src="./relatie-dader-slachtoffer-stacked-percent-2017-2021.svg" alt="SVG chart"&gt;&lt;/p&gt;
@@ -1676,9 +1676,9 @@ and last but not least Lua.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Regex to NFA/DFA Visualizer</title>
-      <link>http://thaumatorium.com/projects/regex2fa/</link>
+      <link>https://thaumatorium.com/projects/regex2fa/</link>
       <pubDate>Thu, 05 Jun 2025 12:22:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/regex2fa/</guid>
+      <guid>https://thaumatorium.com/projects/regex2fa/</guid>
       <description>&lt;section class="regex2fa-page"&gt;
 	&lt;style&gt;
 		.regex2fa-page {
@@ -1871,9 +1871,9 @@ and last but not least Lua.&lt;/p&gt;</description>
     </item>
     <item>
       <title>MIT Courses as of 2023-06-09</title>
-      <link>http://thaumatorium.com/articles/mit-courses/courses/</link>
+      <link>https://thaumatorium.com/articles/mit-courses/courses/</link>
       <pubDate>Fri, 09 Jun 2023 00:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/mit-courses/courses/</guid>
+      <guid>https://thaumatorium.com/articles/mit-courses/courses/</guid>
       <description>&lt;p&gt;I used &lt;a href="https://ocw.mit.edu/search/?s=department_course_numbers.sort_coursenum&amp;amp;u=compact"&gt;MIT OCW&lt;/a&gt; as source,
 then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 &lt;table&gt;
@@ -14295,9 +14295,9 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
     </item>
     <item>
       <title>How I fixed Reddit</title>
-      <link>http://thaumatorium.com/articles/how-i-fixed-reddit/</link>
+      <link>https://thaumatorium.com/articles/how-i-fixed-reddit/</link>
       <pubDate>Fri, 17 Jul 2020 00:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/articles/how-i-fixed-reddit/</guid>
+      <guid>https://thaumatorium.com/articles/how-i-fixed-reddit/</guid>
       <description>&lt;p&gt;2024: Just use Lemmy, lmao - &lt;a href="https://programming.dev/"&gt;programming.dev&lt;/a&gt;&lt;/p&gt;
 &lt;del&gt;
 ## For context
@@ -14312,9 +14312,9 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
     </item>
     <item>
       <title>Fenêtres</title>
-      <link>http://thaumatorium.com/projects/fenetres/</link>
+      <link>https://thaumatorium.com/projects/fenetres/</link>
       <pubDate>Tue, 14 Jul 2020 00:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/projects/fenetres/</guid>
+      <guid>https://thaumatorium.com/projects/fenetres/</guid>
       <description>&lt;div class="fenetres-page"&gt;
 	&lt;style&gt;
 		.fenetres-page {
@@ -14632,7 +14632,7 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 			v.push([-1, 1, 1]);
 			v.push([1, 1, 1]);
 			let eFull = "0-1 1-2 2-3 3-0 4-5 5-6 6-7 7-4 0-5 1-6 2-7 3-4".split(" ");
-			for (let i = eFull.length, ea; i--; ) e.push([+(ea = eFull[i].split("-"))[0], +ea[1]]);
+			for (let i = eFull.length, ea; i--;) e.push([+(ea = eFull[i].split("-"))[0], +ea[1]]);
 			let offset = Math.PI * 0.25,
 				s1 = 0.5 / Math.sqrt(3),
 				s2 = s1 / Math.sqrt(3),
@@ -14669,11 +14669,11 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 					i,
 					l,
 					d;
-				for (d = draws.length; d--; ) {
+				for (d = draws.length; d--;) {
 					let draw = draws[d];
 					let points = [];
 					for (i = 0, l = v.length; i &lt; l; i++) points.push(draw.transform(v[i], rotMatrix));
-					for (i = e.length; i--; ) {
+					for (i = e.length; i--;) {
 						let edge = e[i],
 							p1 = points[edge[0]],
 							p2 = points[edge[1]];
@@ -14688,7 +14688,7 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 				});
 				ctx.lineWidth = 1.2;
 				// ctx.globalCompositeOperation = 'lighter';
-				for (i = allLines.length; i--; ) {
+				for (i = allLines.length; i--;) {
 					l = allLines[i];
 					ctx.strokeStyle = l[5];
 					ctx.beginPath();
@@ -14814,7 +14814,7 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 			// document.addEventListener('mousedown', (e) =&gt; e.which === 3 &amp;&amp; (paused = paused ? false : transpose33(rotMatrix)));
 			// document.addEventListener('contextmenu', (e) =&gt; e.preventDefault());
 			function applyVel() {
-				for (let i = points.length; i--; ) {
+				for (let i = points.length; i--;) {
 					let p = points[i];
 					let vx = (p[0] - p[3]) * friction,
 						vy = (p[1] - p[4]) * friction,
@@ -14833,9 +14833,9 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 			function constraints() {
 				ns = [];
 				// bounds (external cube)
-				for (let i = points.length; i--; ) {
+				for (let i = points.length; i--;) {
 					let p = points[i];
-					for (let j = fs.length; j--; ) {
+					for (let j = fs.length; j--;) {
 						let f = fs[j];
 						let d = dot(p, f) - 1;
 						if (d &gt; 0) {
@@ -14853,7 +14853,7 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 						op = o[1];
 					if (typeof o[0] === "number") {
 						let p = objects[o[0]];
-						for (let j = p.length; j-- &gt; 2; ) {
+						for (let j = p.length; j-- &gt; 2;) {
 							let tri = p[j];
 							let p1 = tri[0],
 								p2 = tri[1],
@@ -14862,7 +14862,7 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 								b = points[p2],
 								c = points[p3];
 							let n = normalize(cross(sub(b, a), sub(c, a)));
-							for (let k = op.length; k--; ) {
+							for (let k = op.length; k--;) {
 								let pt = points[op[k]];
 								let d = dot(sub(pt, a), n);
 								if (d &gt; 0) {
@@ -14878,7 +14878,7 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 					}
 				}
 				// sticks lengths
-				for (let i = sticks.length; i--; ) {
+				for (let i = sticks.length; i--;) {
 					let s = sticks[i],
 						p0 = points[s[0]],
 						p1 = points[s[1]];
@@ -14902,14 +14902,14 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 			function update() {
 				if (!paused) {
 					fs = [];
-					for (let i = fBases.length; i--; ) fs.push(rotateMatrix(fBases[i], rotMatrix));
+					for (let i = fBases.length; i--;) fs.push(rotateMatrix(fBases[i], rotMatrix));
 					applyVel();
-					for (let i = accuracy; i--; ) constraints();
+					for (let i = accuracy; i--;) constraints();
 				}
 				proj = [];
 				lines = [];
 				for (let i = 0, l = points.length; i &lt; l; i++) proj.push(projection(!paused ? points[i] : rotateMatrix(rotateMatrix(points[i], paused), rotMatrix), perspective));
-				for (let i = sticks.length; i--; ) {
+				for (let i = sticks.length; i--;) {
 					let s = sticks[i];
 					if (!s[3]) continue;
 					let a = proj[s[0]],
@@ -14946,7 +14946,7 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
 				ctx.lineWidth = 2 / cubeSize;
 				// ctx.strokeStyle = 'white';
 				// ctx.beginPath();
-				for (let i = lines.length; i--; ) {
+				for (let i = lines.length; i--;) {
 					let l = lines[i];
 					ctx.strokeStyle = l[4];
 					ctx.beginPath();
@@ -15391,9 +15391,9 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
     </item>
     <item>
       <title>Maze Solver</title>
-      <link>http://thaumatorium.com/projects/maze/</link>
+      <link>https://thaumatorium.com/projects/maze/</link>
       <pubDate>Thu, 18 Jun 2020 20:07:58 +0200</pubDate>
-      <guid>http://thaumatorium.com/projects/maze/</guid>
+      <guid>https://thaumatorium.com/projects/maze/</guid>
       <description>&lt;section class="maze-page"&gt;
 	&lt;link rel="stylesheet" href="maze.css" /&gt;
 	&lt;h2&gt;Maze solver 2.0&lt;/h2&gt;
@@ -15449,9 +15449,9 @@ then manipulated the HTML with regex until I had something table-like.&lt;/p&gt;
     </item>
     <item>
       <title>Optimizing your site by splitting JS/CSS into layers</title>
-      <link>http://thaumatorium.com/articles/splitting-js-css-into-2-or-3-files/</link>
+      <link>https://thaumatorium.com/articles/splitting-js-css-into-2-or-3-files/</link>
       <pubDate>Fri, 29 Nov 2019 00:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/splitting-js-css-into-2-or-3-files/</guid>
+      <guid>https://thaumatorium.com/articles/splitting-js-css-into-2-or-3-files/</guid>
       <description>&lt;p&gt;My idea is to split CSS into 3 parts (layers), where each outer part effectively builds on top of the inner part. The same applies to JS. This idea came from analyzing coverage using &lt;a href="https://developers.google.com/web/tools/chrome-devtools/coverage"&gt;Chrome DevTools&lt;/a&gt;.&lt;/p&gt;
 &lt;h3 id="steps-to-optimize"&gt;
 	&lt;a class="self-link" href="#steps-to-optimize"&gt;
@@ -15469,9 +15469,9 @@ After analyzing coverage, split the JS/CSS files into three categories:&lt;/p&gt
     </item>
     <item>
       <title>Spark Files: Keeping Track of Your Ideas, Concepts &amp; Thoughts</title>
-      <link>http://thaumatorium.com/articles/spark-files-and-keeping-track-of-your-ideas-concepts-thoughts/</link>
+      <link>https://thaumatorium.com/articles/spark-files-and-keeping-track-of-your-ideas-concepts-thoughts/</link>
       <pubDate>Sat, 14 Sep 2019 00:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/spark-files-and-keeping-track-of-your-ideas-concepts-thoughts/</guid>
+      <guid>https://thaumatorium.com/articles/spark-files-and-keeping-track-of-your-ideas-concepts-thoughts/</guid>
       <description>&lt;p&gt;For those who don&amp;rsquo;t know what a Spark file is: it&amp;rsquo;s essentially a file (be it in
 Evernote, Google Keep, or in my case, a Markdown text file stored in Dropbox)
 where you can dump random ideas. Once those ideas are recorded, you can review
@@ -15483,9 +15483,9 @@ revisiting it later is a great way to self-critique.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Haskell's fold functions explained</title>
-      <link>http://thaumatorium.com/articles/haskells-fold-functions-explained/</link>
+      <link>https://thaumatorium.com/articles/haskells-fold-functions-explained/</link>
       <pubDate>Wed, 01 May 2019 00:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/articles/haskells-fold-functions-explained/</guid>
+      <guid>https://thaumatorium.com/articles/haskells-fold-functions-explained/</guid>
       <description>&lt;p&gt;Protip: Use &lt;a href="https://repl.it/"&gt;https://repl.it/&lt;/a&gt; to run your own little test
 programs. Yes, they support other languages than Haskell as well.&lt;/p&gt;
 &lt;p&gt;Haskell&amp;rsquo;s fold functions are Higher Order and Recursive functions. If you&amp;rsquo;ve
@@ -15505,9 +15505,9 @@ you&amp;rsquo;ll know what that is. These functions take a function, a first/fin
     </item>
     <item>
       <title>Big O Beginner's Guide</title>
-      <link>http://thaumatorium.com/articles/big-o-beginners-guide/</link>
+      <link>https://thaumatorium.com/articles/big-o-beginners-guide/</link>
       <pubDate>Sat, 16 Mar 2019 00:00:00 +0100</pubDate>
-      <guid>http://thaumatorium.com/articles/big-o-beginners-guide/</guid>
+      <guid>https://thaumatorium.com/articles/big-o-beginners-guide/</guid>
       <description>&lt;h2 id="disclaimer"&gt;
 	&lt;a class="self-link" href="#disclaimer"&gt;
 		Disclaimer
@@ -15521,9 +15521,9 @@ intuition.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Function Kinds and Function Patterns in Functional Programming</title>
-      <link>http://thaumatorium.com/articles/the-different-types-of-functions-in-functional-programming/</link>
+      <link>https://thaumatorium.com/articles/the-different-types-of-functions-in-functional-programming/</link>
       <pubDate>Mon, 15 Oct 2018 00:00:00 +0200</pubDate>
-      <guid>http://thaumatorium.com/articles/the-different-types-of-functions-in-functional-programming/</guid>
+      <guid>https://thaumatorium.com/articles/the-different-types-of-functions-in-functional-programming/</guid>
       <description>&lt;p&gt;In functional programming, the term &amp;ldquo;kind&amp;rdquo; can be somewhat overloaded, especially in languages like Haskell. However, in
 this context, we are referring to different shapes of functions and their behaviors. Some of these are truly different
 kinds of functions, while others are simply common patterns or abstractions that you will quickly run into when learning
@@ -15537,9 +15537,9 @@ FP.&lt;/p&gt;
     </item>
     <item>
       <title>Fatal Flaws in SQL</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/</link>
       <pubDate>Mon, 15 Aug 1988 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1988-fatal-flaws-in-sql/</guid>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;
 	&lt;head&gt;
@@ -15600,9 +15600,9 @@ FP.&lt;/p&gt;
     </item>
     <item>
       <title>Does your DBMS run by the rules?</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985b-does-your-dmbs-run-by-the-rules/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985b-does-your-dmbs-run-by-the-rules/</link>
       <pubDate>Mon, 21 Oct 1985 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985b-does-your-dmbs-run-by-the-rules/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985b-does-your-dmbs-run-by-the-rules/</guid>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;
 	&lt;head&gt;
@@ -15715,9 +15715,9 @@ FP.&lt;/p&gt;
     </item>
     <item>
       <title>Is your DBMS really relational?</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985a-is-your-dbms-really-relational/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985a-is-your-dbms-really-relational/</link>
       <pubDate>Mon, 14 Oct 1985 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985a-is-your-dbms-really-relational/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1985a-is-your-dbms-really-relational/</guid>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;
 	&lt;head&gt;
@@ -15771,9 +15771,9 @@ FP.&lt;/p&gt;
     </item>
     <item>
       <title>FURTHER NORMALIZATION OF THE DATA BASE RELATIONAL MODEL</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/</link>
       <pubDate>Tue, 31 Aug 1971 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1971b-further-normalization-of-the-data-base-relational-model/</guid>
       <description>&lt;h1 id="further-normalization-of-the-data-base-relational-model"&gt;
 	&lt;a class="self-link" href="#further-normalization-of-the-data-base-relational-model"&gt;
 		FURTHER NORMALIZATION OF THE DATA BASE RELATIONAL MODEL
@@ -15792,9 +15792,9 @@ San Jose, California&lt;/p&gt;
     </item>
     <item>
       <title>DERIVABILITY, REDUNDANCY AND CONSISTENCY OF RELATIONS STORED IN LARGE DATA BANKS</title>
-      <link>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/</link>
+      <link>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/</link>
       <pubDate>Tue, 19 Aug 1969 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/</guid>
+      <guid>https://thaumatorium.com/articles/the-papers-of-ef-the-coddfather-codd/1969-derivability-redundancy-and-consistency-of-relations-stored-in-large-data-banks/</guid>
       <description>&lt;!doctype html&gt;
 &lt;html lang="en"&gt;
 	&lt;head&gt;
@@ -15826,9 +15826,9 @@ San Jose, California&lt;/p&gt;
     </item>
     <item>
       <title/>
-      <link>http://thaumatorium.com/knowledge-base/crypto-subreddits/cryptos/</link>
+      <link>https://thaumatorium.com/knowledge-base/crypto-subreddits/cryptos/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://thaumatorium.com/knowledge-base/crypto-subreddits/cryptos/</guid>
+      <guid>https://thaumatorium.com/knowledge-base/crypto-subreddits/cryptos/</guid>
       <description>&lt;table class=fuck-huge&gt;
 	&lt;caption&gt;A giant table with all current (current meaning 2021-06-07) cryptos available on coinmarketcap.com&lt;/caption&gt;
 	&lt;tr&gt;&lt;th scope="col"&gt;Rank&lt;/th&gt;&lt;th scope="col"&gt;Name&lt;/th&gt;&lt;th scope="col"&gt;Symbol&lt;/th&gt;&lt;th scope="col"&gt;Market Cap&lt;/th&gt;&lt;th scope="col"&gt;Price&lt;/th&gt;&lt;th scope="col"&gt;Circulating Supply&lt;/th&gt;&lt;th scope="col"&gt;Volume(24h)&lt;/th&gt;&lt;th scope="col"&gt;% 1h&lt;/th&gt;&lt;th scope="col"&gt;% 24h&lt;/th&gt;&lt;th scope="col"&gt;% 7d&lt;/th&gt;&lt;/tr&gt;
